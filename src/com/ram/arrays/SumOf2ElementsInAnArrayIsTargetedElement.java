@@ -1,4 +1,4 @@
-package com.cg.arrays;
+package com.ram.arrays;
 
 public class SumOf2ElementsInAnArrayIsTargetedElement {
     public static void main(String[] args) {

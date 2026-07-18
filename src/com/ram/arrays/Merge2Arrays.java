@@ -1,4 +1,4 @@
-package com.cg.arrays;
+package com.ram.arrays;
 
 import java.util.Arrays;
 

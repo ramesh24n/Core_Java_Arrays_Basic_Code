@@ -1,4 +1,4 @@
-package com.cg.arrays;
+package com.ram.arrays;
 
 import java.util.Arrays;
 import java.util.Comparator;
@@ -9,14 +9,14 @@ public class MaxMinForFirst3ElementsOfArray {
         int x[] = {45, 12, 56, 15, 24, 75, 31, 89};
 
         IntStream.of(x).sorted().limit(3).forEach(System.out::println);
-        System.out.println("============1==============");
+        System.out.println("==========================");
 
         IntStream.of(x).mapToLong(c -> (char) c).boxed().sorted(Comparator.comparingLong(Long::reverse)).
                 limit(3).forEach(System.out::println);
-        System.out.println("===================ee===============");
+        System.out.println("==================================");
         var list = Arrays.asList(45, 12, 56, 15, 24, 75, 31, 89);
         list.stream().sorted(Comparator.reverseOrder()).limit(3).forEach(System.out::println);
-        System.out.println("=============2=============");
+        System.out.println("==========================");
         list.stream().sorted().limit(3).forEach(System.out::println);
 
 
