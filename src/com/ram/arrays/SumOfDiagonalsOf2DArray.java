@@ -9,6 +9,19 @@ public class SumOfDiagonalsOf2DArray {
                         {4, 5, 6},
                         {7, 8, 9}
                 };
+        sumOfDiagonals(arr);
+
+        int matrix[][] =
+                {
+                        {1, 2, 3, 4},
+                        {5, 6, 7, 8},
+                        {9, 10, 11, 12},
+                        {13, 14, 15, 16}
+                };
+        sumOfDiagonals(matrix);
+    }
+
+    private static void sumOfDiagonals(int[][] arr) {
         //principle diagonal
         int pd = 0;
         //secondary diagonal
