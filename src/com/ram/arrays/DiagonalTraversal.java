@@ -20,6 +20,30 @@ public class DiagonalTraversal {
                 };
 
         diagonalTraversal(matrix);
+        System.out.println();
+        System.out.println("Array Traversal With Single loop");
+        diagonalTraversalWithSingleLoop(matrix);
+        System.out.println();
+        diagonalTraversalWithSingleLoop(arr);
+    }
+
+    private static void diagonalTraversalWithSingleLoop(int[][] matrix) {
+
+        int n = matrix.length;
+        int m = matrix[0].length;
+
+        for (int i = 0; i < m + n - 1; i++) {
+
+            int row = i < n ? 0 : i - n + 1;
+            int col = i < n ? i : n - 1;
+
+            while (row < n && col >= 0) {
+                System.out.print(matrix[row][col] + " ");
+                row++;
+                col--;
+            }
+        }
+        System.out.println();
     }
 
     private static void diagonalTraversal(int[][] arr) {
